@@ -9,9 +9,8 @@ class Student {
 public void displayStudent() {
     System.out.println("Student feature added!");
 }
-
 	public static void main(String[] args){
-		System.out.println("Hello from main branch!");
+ 	System.out.println("Hello from main and feature branches!");
 }
 
 }
