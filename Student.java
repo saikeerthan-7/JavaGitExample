@@ -11,7 +11,7 @@ public void displayStudent() {
 }
 
 	public static void main(String[] args){
-		System.out.println("Learning Git Version Control!");
+		System.out.println("Hello from main branch!");
 }
 
 }
